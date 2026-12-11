@@ -1,0 +1,10 @@
+# Arquivos temporários do Excel
+~$*.xlsx
+
+# Arquivos do sistema operacional
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Configurações locais do VS Code
+.vscode/
