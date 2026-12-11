@@ -115,7 +115,7 @@ As evidências foram organizadas por módulo, permitindo relacionar os resultado
 - Carrinho — CT-013 a CT-017.
 - Checkout — CT-018 a CT-025.
 
-- ### CT-005 — Autenticação com usuário bloqueado
+### CT-005 — Autenticação com usuário bloqueado
 
 Validação do impedimento de acesso de uma conta bloqueada
 e apresentação da mensagem de erro correspondente.
@@ -127,7 +127,7 @@ e apresentação da mensagem de erro correspondente.
 Validação da organização dos produtos do menor para
 o maior preço, preservando a integridade do catálogo.
 
-![Evidência CT-011](evidencias/catálogo/CT-011_ordenacao_preco_crescente.png)
+![Evidência CT-011](evidencias/Catalogo/CT-011_ordenacao_preco_crescente.png)
 
 ### CT-014 — Adição de dois produtos ao carrinho
 
