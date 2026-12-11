@@ -134,7 +134,7 @@ o maior preço, preservando a integridade do catálogo.
 Validação da integridade dos produtos, quantidades,
 preços e indicador de itens no carrinho.
 
-![Evidência CT-014](evidencias/carrinho/CT-014_adicionar_dois_produtos.png)
+![Evidência CT-014](evidencias/Carrinho/CT-014_adicionar_dois_produtos.png)
 
 ### CT-025 — Validação dos valores do checkout
  
