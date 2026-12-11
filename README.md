@@ -102,10 +102,11 @@ Os tempos apresentados correspondem à execução registrada dos casos de teste,
 |---|---|
 | [Mapa de requisitos](docs/01_mapa_e_requisitos.md) | Mapeamento funcional, requisitos candidatos, observações e rastreabilidade |
 | [Plano de testes](docs/02_plano_de_testes.md) | Estratégia, escopo, ambiente, prioridades, riscos e critérios de execução |
-|| [Baixar planilha de casos de teste (.xlsx)](https://github.com/Guithesant/qa-manual-ecommerce-saucedemo/raw/main/casos_de_teste.xlsx) | 25 casos documentados, resultados, indicadores e matriz de riscos | |
+| [Baixar casos de teste (.xlsx)](https://github.com/Guithesant/qa-manual-ecommerce-saucedemo/raw/main/casos_de_teste.xlsx) | 25 casos documentados, resultados, indicadores e matriz de riscos |
 | [Relatório final](docs/03_relatorio_final.md) | Consolidação dos resultados, análise de cobertura, riscos residuais e recomendação de liberação |
 | [Gestão de defeitos](bugs/) | Modelo de reporte e registro de defeitos do ciclo |
 | [Evidências](evidencias/) | Capturas de tela organizadas por módulo e caso de teste |
+
 
 ## Evidências de execução
 
